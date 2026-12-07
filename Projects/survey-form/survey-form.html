@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Survey Form</title>
+    <link rel="stylesheet" href="survey-form-styles.css" />
+    <style>
+      @import url("https://fonts.googleapis.com/css2?family=Caveat:wght@400..700&display=swap");
+      @import url("https://fonts.googleapis.com/css2?family=Acme&display=swap");
+    </style>
+  </head>
+
+  <body>
+    <h1 id="title">Pizza Preference Form</h1>
+    <img src="pizzaImage.png" alt="A pepperoni pizza on a round wooden tray" />
+    <p id="description">Please provide details on your preferred pizza types</p>
+
+    <form
+      id="survey-form"
+      method="POST"
+      action="https://pizza-survey.freecodecamp.org"
+    >
+      <fieldset>
+        <legend>Personal Information</legend>
+        <label id="name-label" for="name">Name (required):</label>
+        <input
+          type="text"
+          id="name"
+          name="name"
+          placeholder="Jane Doe"
+          required
+          size="15"
+        />
+
+        <label id="email-label" for="email">Email address (required):</label>
+        <input
+          placeholder="example@email.com"
+          required
+          id="email"
+          type="email"
+          name="email"
+          size="20"
+        />
+        <label id="number-label" for="number">Age (optional):</label>
+        <input
+          placeholder="16"
+          type="number"
+          name="number"
+          id="number"
+          min="1"
+          max="150"
+        />
+      </fieldset>
+
+      <fieldset>
+        <legend>Do you like pizza?</legend>
+        <input
+          checked
+          id="yes-option"
+          type="radio"
+          name="radio-button"
+          value="yes"
+        />
+        <label for="yes-option">Yes</label>
+        <input id="no-option" type="radio" name="radio-button" value="no" />
+        <label for="no-option">No</label>
+      </fieldset>
+
+      <fieldset>
+        <legend>
+          What toppings are on your ideal pizza? (Check all that apply)
+        </legend>
+
+        <input type="checkbox" id="pepperoni" name="choice" value="pepperoni" />
+        <label for="pepperoni">Pepperoni</label>
+
+        <input type="checkbox" id="pineapple" name="choice" value="pineapple" />
+        <label for="pineapple">Pineapple</label>
+
+        <input type="checkbox" id="olives" name="choice" value="olives" />
+        <label for="olives">Olives</label>
+
+        <input type="checkbox" id="mushrooms" name="choice" value="mushrooms" />
+        <label for="mushrooms">Mushrooms</label>
+
+        <input type="checkbox" id="other" name="choice" value="other" />
+        <label for="other">Other</label>
+      </fieldset>
+
+      <fieldset>
+        <legend>Crust Type</legend>
+
+        <label for="crust">What is your prefferred crust type?</label>
+
+        <select name="crust" id="dropdown">
+          <option selected value="brick-oven">Brick oven</option>
+          <option value="thin">Thin</option>
+          <option value="deep-dish">Deep Dish</option>
+          <option value="stuffed">Stuffed</option>
+        </select>
+      </fieldset>
+
+      <label for="comments">Other Preferences?</label>
+      <textarea cols="30" rows="8" name="comments" id="comments"></textarea>
+
+      <button id="submit" type="submit">Submit Form</button>
+    </form>
+  </body>
+</html>
