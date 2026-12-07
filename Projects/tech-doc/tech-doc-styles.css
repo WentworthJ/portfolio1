@@ -105,3 +105,123 @@ body {
   margin: 20px auto;
   object-fit: contain;
 }
+
+
+
+
+
+/* FIX 0: Ensures main content appears beside the navigation bar */
+
+@media (min-width: 641px) {
+  #main-doc {
+    margin-left: 260px;
+    padding: 40px;
+  }
+}
+
+/* Adjusts navigation and content spacing for tablet screens */
+@media (min-width: 641px) and (max-width: 1024px) {
+  #main-doc {
+    margin-left: 220px;
+    padding: 30px;
+  }
+}
+
+/* Ensures content displays underneath the navbar on mobile */
+@media (max-width: 640px) {
+  #main-doc {
+    margin-left: 0;
+    padding: 20px;
+  }
+}
+
+/* FIX 1: Give the main content more room */
+#main-doc {
+  width: auto;
+  max-width: none;
+  min-width: 0;
+  margin-right: 20px;
+}
+
+/* FIX 2: Ensure images display properly */
+.section-image {
+  display: block;
+  width: 100%;
+  max-width: 600px;
+  height: auto;
+  min-height: 100px;
+  object-fit: contain;
+  margin: 20px auto;
+}
+
+/* FIX 3: Improve desktop spacing */
+@media (min-width: 1025px) {
+  #main-doc {
+    margin-left: 260px;
+    padding: 40px;
+  }
+}
+
+/* FIX 4: Improve tablet spacing */
+@media (min-width: 641px) and (max-width: 1024px) {
+  #main-doc {
+    margin-left: 220px;
+    padding: 30px;
+  }
+}
+
+/* FIX 5: Mobile layout */
+@media (max-width: 640px) {
+  #main-doc {
+    margin-left: 0;
+    margin-right: 0;
+    padding: 20px;
+  }
+}
+
+/* DESKTOP AND TABLET LAYOUT FIX */
+@media (min-width: 641px) {
+  body {
+    display: block;
+  }
+
+  #navbar {
+    position: fixed;
+    left: 0;
+    top: 0;
+    width: 260px;
+    height: 100vh;
+    z-index: 1000;
+  }
+
+  #main-doc {
+    display: block;
+    width: auto;
+    max-width: none;
+    margin-left: 260px;
+    padding: 40px;
+  }
+
+  .main-section {
+    width: 100%;
+  }
+}
+
+/* MOBILE LAYOUT */
+@media (max-width: 640px) {
+  body {
+    display: block;
+  }
+
+  #navbar {
+    position: relative;
+    width: 100%;
+    height: auto;
+  }
+
+  #main-doc {
+    width: 100%;
+    margin: 0;
+    padding: 20px;
+  }
+}
