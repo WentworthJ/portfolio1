@@ -1,0 +1,107 @@
+/* Applies border-box sizing to all elements*/
+
+* {
+  box-sizing: border-box;
+}
+
+/* styles body with a responsive grid layout. */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  display: grid;
+  grid-template-columns: 1fr;
+  min-width: 0;
+}
+
+/* Creates a fixed navigation bar on the left side of the screen with a blue background and white text*/
+#navbar {
+  position: fixed;
+  left: 0;
+  top: 0;
+  width: 250px;
+  height: 100%;
+  background-color: #001a9a;
+  color: white;
+  padding: 20px;
+}
+
+/* Styles the navigation bar header by increasing its font size, making it bold, and adding space below it. */
+#navbar header {
+  font-size: 1.3rem;
+  font-weight: bold;
+  margin-bottom: 15px;
+}
+
+/* Styles navigation links as block elements so each link appears on its own line and has white text and no underline. */
+#navbar a {
+  display: block;
+  color: white;
+  padding: 10px;
+  text-decoration: none;
+}
+/* Applies responsive styling to screens 640px wide or smaller. */
+@media (max-width: 640px) {
+  /* Makes the navigation bar take up the full screen width
+     and adjusts its height to fit its contents. */
+  #navbar {
+    position: relative;
+    width: 100%;
+    height: auto;
+  }
+  /* Removes the left margin from the main content
+     so it fits properly beneath the navigation bar. */
+  #main-doc {
+    margin-left: 0;
+  }
+}
+/* Applies tablet-size styling */
+@media (min-width: 641px) and (max-width: 1024px) {
+  /* Creates a 220px navigation column and a flexible content column.
+     Aligns grid items to the top of their columns. */
+  body {
+    grid-template-columns: 220px minmax(0, 1fr);
+    align-items: start;
+  }
+  /* Sets the navigation bar width to 220px
+     and ensures it fills at least the full viewport height. */
+  #navbar {
+    min-height: 100vh;
+    width: 220px;
+  }
+  /* Adds 30px of spacing around the main content*/
+  #main-doc {
+    padding: 30px;
+  }
+}
+
+/* Applies desktop-specific styling to screens 1025px wide or larger.
+   Provides a wider navigation column and additional content spacing. */
+@media (min-width: 1025px) {
+  /* Applies tablet-size styling */
+  body {
+    grid-template-columns: 260px minmax(0, 1fr);
+  }
+  /* Sets the navigation bar width to 260px, ensures it fills
+     at least the viewport height, and adjusts its internal spacing. */
+  #navbar {
+    width: 260px;
+    min-height: 100vh;
+    padding: 30px 20px;
+  }
+  /* Limits the main content to 1100px wide and adds
+     40px of padding around its contents. */
+  #main-doc {
+    max-width: 1100px;
+    padding: 40px;
+  }
+}
+
+/*make images responsive*/
+.section-image {
+  display: block;
+  width: 100%;
+  max-width: 600px;
+  height: auto;
+  margin: 20px auto;
+  object-fit: contain;
+}
