@@ -1,0 +1,188 @@
+:root {
+  --color-dark: #0c0c0c;
+  --color-gold: #ffb30e;
+  --color-light: #f2f2f2;
+  --color-blue-light: #e6f7ff;
+  --color-accent: #00bcd4;
+  --color-card: #ffffff;
+  --color-text: #333333;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  overflow-x: hidden;
+}
+
+body {
+  margin: 0;
+  width: 100%;
+  overflow-x: hidden;
+  font-family: "Josefin Sans", sans-serif;
+  line-height: 1.6;
+}
+
+/* Header */
+#header {
+  font-family: "Playwrite AU SA", cursive;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  background-color: var(--color-dark);
+  color: var(--color-gold);
+  padding: 15px 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  z-index: 1000;
+}
+
+#header h1 {
+  font-size: 20px;
+  margin: 0;
+}
+
+/* Navigation */
+#nav-bar {
+  display: flex;
+  gap: 25px;
+}
+
+.nav-link {
+  color: var(--color-gold);
+  text-decoration: none;
+}
+
+.nav-link:hover {
+  color: var(--color-accent);
+}
+
+/* Main content */
+main {
+  border: solid var(--color-gold);
+  padding: 140px 30px 30px;
+  background-color: var(--color-dark);
+}
+
+section {
+  padding: 40px 20px;
+  margin-bottom: 20px;
+}
+
+section h2 {
+  text-align: center;
+  color: var(--color-dark);
+  margin-bottom: 30px;
+}
+
+/* Home section */
+#home {
+  background-color: var(--color-light);
+  text-align: center;
+}
+
+#profile-img {
+  width: 180px;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 5px solid var(--color-gold);
+}
+
+/* Projects and Labs */
+#projects,
+#labs {
+  background-color: var(--color-blue-light);
+}
+
+.projects-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 20px;
+}
+
+.project-card {
+  background-color: var(--color-card);
+  padding: 25px;
+  border-radius: 8px;
+  text-align: center;
+  color: var(--color-text);
+}
+
+.project-card img {
+  width: 100%;
+  max-width: 350px;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.project-card h3 a {
+  color: var(--color-dark);
+  text-decoration: none;
+}
+
+.project-card h3 a:hover {
+  color: var(--color-accent);
+}
+
+/* Footer */
+footer {
+  border: solid var(--color-gold);
+  padding: 30px;
+  background-color: var(--color-dark);
+  color: var(--color-gold);
+  text-align: center;
+}
+
+/* Responsive design */
+@media (min-width: 600px) {
+  .projects-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  #header {
+    flex-direction: row;
+  }
+}
+
+@media (min-width: 900px) {
+  .projects-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+/* Smaller screens */
+@media (max-width: 599px) {
+  #header {
+    flex-direction: column;
+    gap: 10px;
+    padding: 10px;
+  }
+
+  #header h1 {
+    font-size: 16px;
+    text-align: center;
+  }
+
+  #nav-bar {
+    gap: 15px;
+  }
+
+  .nav-link {
+    font-size: 14px;
+  }
+
+  main {
+    padding: 160px 15px 20px;
+  }
+
+  #form {
+    flex-direction: column;
+  }
+}
