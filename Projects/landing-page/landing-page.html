@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="stylesheet" href="landing-page-styles.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Josefin+Sans:ital,wght@0,100..700;1,100..700&family=Playwrite+AU+SA:wght@100..400&display=swap"
+      rel="stylesheet"
+    />
+    <title>Product Landing Page</title>
+  </head>
+
+  <body>
+    <header id="header">
+      <img
+        id="header-img"
+        src="Supakit_white.png"
+        alt="A brown cat wearing a Supakit collar"
+      />
+
+      <nav id="nav-bar">
+        <a class="nav-link" href="#home">Home</a>
+        <a class="nav-link" href="#about">About</a>
+        <a class="nav-link" href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <section id="home">
+        <h1>Leather Breakaway Cat Collar</h1>
+        <p>
+          Our Breakaway cat collar is a stylish and comfortable option for your
+          cat with removable parts
+        </p>
+
+        <form
+          id="form"
+          action="https://www.freecodecamp.org/email-submit"
+          method="POST"
+        >
+          <input
+            id="email"
+            type="email"
+            name="email"
+            placeholder="Enter your email for a 10% discount"
+            required
+          />
+          <input id="submit" type="submit" value="Submit" />
+        </form>
+      </section>
+
+      <section id="features">
+        <h2>Our Features</h2>
+
+        <div class="features-grid">
+          <div class="feature">
+            <h3>Safety First</h3>
+            <p>
+              Each breakaway cat collar incorporates a high-quality,
+              vet-recommended quick release buckle for safe daily wear.
+            </p>
+          </div>
+
+          <div class="feature">
+            <h3>Removable bell</h3>
+            <p>
+              Delivered with a high-quality, removable jingle bell, so you can
+              use the cat collar with bell or without.
+            </p>
+          </div>
+
+          <div class="feature">
+            <h3>Adjustable Slimline Band</h3>
+            <p>Fully adjustable in length for a secure, comfortable fit.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="about">
+        <h2>Pricing</h2>
+        <img
+          id="cat-img"
+          src="LeatherBreakawayCatCollars-Supakit-AzureBlue.jpg"
+          alt="A brown cat wearing a Supakit collar"
+        />
+        <p>Regular: $42.00</p>
+        <p>Kitten: $32.00</p>
+      </section>
+
+      <section id="contact">
+        <h2>Video</h2>
+        <iframe
+          id="video"
+          width="560"
+          height="315"
+          src="https://www.youtube.com/embed/v9aWc9Tb1RM"
+          title="YouTube video player"
+          allowfullscreen
+        >
+        </iframe>
+      </section>
+    </main>
+
+    <footer>
+      <p>
+        Main site link
+        <a class="link" href="https://supakit.co/" target="_blank"
+          >Supakit Site</a
+        >
+      </p>
+      <p>Name: Jason Wentworth</p>
+      <p>Course Name: DEV289</p>
+      <p>Date: 11/29/2026</p>
+    </footer>
+  </body>
+</html>
