@@ -1,0 +1,77 @@
+/* Create your own css */
+/* Use fonts, colors, and box model concepts */
+* {
+  box-sizing: border-box;
+}
+
+.card {
+  max-width: 1520px;
+  padding: 120px;
+  border: solid darkslateblue;
+  border-radius: 5%;
+  margin: 0 auto;
+  background-color: antiquewhite;
+}
+
+header {
+  font-family: "Edu QLD Hand", sans-serif;
+  padding: 20px;
+  background-color: rgb(224 172 213);
+  box-shadow: 0 0 3px 3px #3993dd;
+  line-height: 70px;
+}
+
+body {
+  padding: 20px;
+  background-color: #3993dd;
+  fotn-color: black;
+  font-family: "Josefin Sans", sans-serif;
+  font-size: 30px;
+  line-height: 50px;
+  font-weight: 350;
+  text-align: center;
+}
+
+footer {
+  padding: 0px;
+}
+
+h1,
+h2 {
+  margin: 15px 0px;
+  box-shadow: 0 0 3px 3px rgb(224 172 213);
+}
+
+li {
+  margin: 5px;
+  font-size: 2.2rem;
+}
+
+img {
+  box-shadow: 0 0 3px 3px #8a8a8a;
+}
+
+/* I've helped you out with the image */
+/* Use your own image, upload to CodeSandbox and if it 
+won't display, go to imgBB and upload for free then 
+grab the url to swap in the index.html file */
+
+.avatar {
+  object-fit: cover;
+  max-width: 70%; /* this makes the image responsive */
+  border: 1px solid white;
+}
+
+.edu-qld-hand-<uniquifier > {
+  font-family: "Edu QLD Hand", cursive;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+}
+
+.josefin-sans-<uniquifier > {
+  font-family: "Josefin Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+}
