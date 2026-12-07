@@ -1,0 +1,214 @@
+<!--
+LAB 3 FIXES
+
+1. Problem: HTML document did not specify the language.
+Fix: Added lang="en" to the opening html tag.
+
+2. Problem: Page did not have a skip navigation link for keyboard and screen reader users.
+Fix: Added a skip link that takes users directly to the main content.
+
+3. Problem: Header and navigation used generic div elements.
+Fix: Replaced div elements with semantic <header> and <nav> elements.
+
+4. Problem: Logo image had no alt text.
+Fix: Added alt="Eastside Readers" to describe the logo.
+
+5. Problem: Main page content was not identified with a semantic element.
+Fix: Replaced the content div with a <main> element and added id="main".
+
+6. Problem: Section headings used h4 elements instead of an appropriate heading hierarchy.
+Fix: Changed the section headings from <h4> to <h2>.
+
+7. Problem: Meeting schedule table did not have a caption describing its purpose.
+Fix: Added a <caption> to identify the table as the Eastside Readers Fall Meeting Schedule.
+
+8. Problem: Table did not use semantic table header elements.
+Fix: Added <thead>, <tbody>, and <th> elements to organize the table.
+
+9. Problem: Table headers did not identify their relationship to the columns.
+Fix: Added scope="col" to each <th> element.
+
+10. Problem: Book cover images did not have alt text.
+Fix: Added descriptive alt attributes to all three book images.
+
+11. Problem: Book titles used generic div elements instead of heading elements.
+Fix: Changed the card-title div elements to <h3> elements.
+
+12. Problem: Book links had generic link text that did not identify which book they referred to.
+Fix: Changed the link text to include the corresponding book titles.
+
+13. Problem: The club rules link used unclear link text.
+Fix: Changed "click here" to "Learn about our club rules" to make the link purpose clearer.
+
+14. Problem: Form inputs did not have associated labels.
+Fix: Added <label> elements and matching for and id attributes for the name and email fields.
+
+15. Problem: Email address input used type="text" instead of an email-specific input type.
+Fix: Changed the input type to type="email".
+
+16. Problem: Join button was a div with an onclick event instead of a semantic button.
+Fix: Replaced the div with a <button type="submit"> element.
+
+17. Problem: Footer content was inside a generic div element.
+Fix: Replaced the footer div with a semantic <footer> element.
+
+18. Problem: Document title was too generic.
+Fix: Changed the page title from "Page" to "Eastside Readers Book Club".
+
+19. Problem: Keyboard focus indicators were removed using outline: none, making it difficult for keyboard users to see which element was selected.
+Fix: Changed :focus to :focus-visible and added a visible 2px blue outline with a 4px offset for links, buttons, and input fields.
+
+20. Problem: Header was not easily accessible after scrolling down the page.
+Fix: Added position: sticky, top: 0, and z-index: 100 to keep the header visible at the top of the screen while scrolling.
+
+21. Problem: Join button background color (#e8a87c) had poor contrast with white text.
+Fix: Darkened the background color to #A14F1B to improve text contrast and readability.
+
+22. Problem: Footer note text color (#b5aea3) had poor contrast against the light footer background.
+Fix: Darkened the text color to #706661 to make the footer text easier to read.
+
+23. Problem: Skip navigation link did not have styling to make it available to keyboard users.
+Fix: Added a .skip-link style that hides the link off-screen until it receives keyboard focus. Added padding, background color, text color, and positioning to make it visible when focused.
+
+24. Problem: When navigating to the main content using the skip link or navigation links, the sticky header could cover the section heading.
+Fix: Added scroll-margin-top: 80px to #main so the main content has space below the sticky header when navigating to it.
+
+-->
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Eastside Readers Book Club</title>
+    <link rel="stylesheet" href="lab3-styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to main content</a>
+
+    <header class="header">
+      <img
+        src="https://placehold.co/160x60/2d3a4a/ffffff?text=Eastside+Readers"
+        class="logo"
+        alt="Eastside Readers"
+      />
+      <nav class="nav">
+        <a href="#schedule">Schedule</a>
+        <a href="#books">This Season</a>
+        <a href="#join">Join</a>
+      </nav>
+    </header>
+
+    <main id="main" class="content">
+      <h1>Eastside Readers Book Club</h1>
+      <p class="intro">
+        We are a friendly group of readers who meet once a month at the
+        Crossroads Library to talk about a book, drink too much coffee, and
+        argue about endings. Everyone is welcome, whether you read fifty books a
+        year or two.
+      </p>
+
+      <h2 id="schedule">Fall Meeting Schedule</h2>
+      <table>
+        <caption>
+          Eastside Readers Fall Meeting Schedule
+        </caption>
+        <thead>
+          <tr>
+            <th scope="col">Date</th>
+            <th scope="col">Book</th>
+            <th scope="col">Author</th>
+            <th scope="col">Host</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Sept 17</td>
+            <td>The Remains of the Day</td>
+            <td>Kazuo Ishiguro</td>
+            <td>Maria</td>
+          </tr>
+          <tr>
+            <td>Oct 15</td>
+            <td>Braiding Sweetgrass</td>
+            <td>Robin Wall Kimmerer</td>
+            <td>Devon</td>
+          </tr>
+          <tr>
+            <td>Nov 19</td>
+            <td>Project Hail Mary</td>
+            <td>Andy Weir</td>
+            <td>Priya</td>
+          </tr>
+          <tr>
+            <td>Dec 17</td>
+            <td>A Christmas Memory</td>
+            <td>Truman Capote</td>
+            <td>Sam</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <h2 id="books">This Season's Picks</h2>
+      <div class="cards">
+        <div class="card">
+          <img
+            src="https://placehold.co/300x180/c9b79c/2d3a4a?text=Book+Cover"
+            alt="Project Hail Mary Book Cover"
+          />
+          <h3 class="card-title">Project Hail Mary</h3>
+          <p>
+            A lone astronaut wakes up with no memory and one job: save the
+            Earth. Funny, fast, and surprisingly moving.
+          </p>
+          <a href="https://www.goodreads.com/">Read Project Hail Mary</a>
+        </div>
+        <div class="card">
+          <img
+            src="https://placehold.co/300x180/9cb5c9/2d3a4a?text=Book+Cover"
+            alt="Braiding Sweetgrass Book Cover"
+          />
+          <h3 class="card-title">Braiding Sweetgrass</h3>
+          <p>
+            A botanist and member of the Citizen Potawatomi Nation writes about
+            plants, science, and gratitude.
+          </p>
+          <a href="https://www.goodreads.com/">Read Braiding Sweetgrass</a>
+        </div>
+        <div class="card">
+          <img
+            src="https://placehold.co/300x180/b9c99c/2d3a4a?text=Book+Cover"
+            alt="The Remains of the Day Book Cover"
+          />
+          <h3 class="card-title">The Remains of the Day</h3>
+          <p>
+            An English butler takes a road trip and slowly realizes what his
+            loyalty has cost him.
+          </p>
+          <a href="https://www.goodreads.com/">Read The Remains of the Day</a>
+        </div>
+      </div>
+
+      <h2 id="join">Join the Club</h2>
+      <p>
+        Sign up and we'll email you the next book and meeting details.
+        <a href="#">Learn about our club rules</a>.
+      </p>
+      <form>
+        <label for="name">Your Name</label>
+        <input id="name" type="text" placeholder="Your name" />
+        <label for="email">Email address</label>
+        <input id="email" type="email" placeholder="Email address" />
+
+        <button type="submit" class="btn">Join</button>
+      </form>
+    </main>
+
+    <footer class="footer">
+      <p class="note">
+        Meetings are held the third Thursday of every month, 6:30 to 8:00 PM, in
+        Room 2 at the Crossroads Library. Parking is free after 6 PM.
+      </p>
+    </footer>
+  </body>
+</html>
